@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+
+# macOS / exFAT metadata
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets, models, logs (usually too large for GitHub)
+data/
+datasets/
+*.pt
+*.pth
+*.h5
+*.keras
+*.ckpt
+runs/
+wandb/
+
+# Editors
+.vscode/
+.idea/
